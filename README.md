@@ -170,3 +170,4 @@ tests/test_game.py # full-game tests against a fake client
   `@client.on_message`; routing is by message, not per-channel duplication.
 - ✅ Public repo, secrets in `.env` (gitignored), `.env.example` committed.
 - ✅ Inference on Featherless.ai (OpenAI-compatible), with an offline fallback.
+# caspian
